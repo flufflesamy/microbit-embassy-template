@@ -1,2 +1,5 @@
 [template]
 cargo_generate_version = ">=0.23.11"
+
+[placeholders]
+description = { type = "string", prompt = "Description for the crate?" }

@@ -1,5 +1,7 @@
 [template]
 cargo_generate_version = ">=0.23.11"
+ignore = ["Cargo.lock"]
 
 [placeholders]
-description = { type = "string", prompt = "Description for the crate?" }
+description = { type = "string", prompt = "Description for the crate?", default = "" }
+editor = { type = "array", prompt = "Include editor support?", choices = ["vscode", "zed"] }

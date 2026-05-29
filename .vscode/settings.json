@@ -1,0 +1,7 @@
+// SPDX-FileCopyrightText: 2026 Amy Poon <amy@amypoon.me>
+//
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+{
+  "rust-analyzer.check.allTargets": false,
+  "rust-analyzer.cargo.target": "thumbv7em-none-eabihf"
+}
